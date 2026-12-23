@@ -1,0 +1,5 @@
+# Local development artifacts
+.git
+**/__pycache__
+**/*.py[cod]
+.venv
